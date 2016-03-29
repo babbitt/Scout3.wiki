@@ -11,7 +11,7 @@
     - Jquery
     - X-tag core
     - Scout3.js
-    Want all 3? Here's a zip
+    Want all 3? [Here's a zip](https://github.com/josephbabbitt/Scout3/archive/V0.0002.zip)
 - create all of your tags and make sure that they all have is attributes **EVERY TAG NEEDS AN `IS="SomethingUnique"`**
 - Inputs `<scout3-input>`
 - 

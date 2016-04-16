@@ -5,7 +5,7 @@
 3. [scout3-screen](https://github.com/josephbabbitt/Scout3/wiki/#--screens-scout3-screen)
 4. [scout3-timer](https://github.com/josephbabbitt/Scout3/wiki/--timers-scout3-timer)
 5. [Classes](https://github.com/josephbabbitt/Scout3/wiki/#--clases)
-6. [Global javacript functions](https://github.com/josephbabbitt/Scout3/wiki/#--functions)
+6. [Global javascript functions](https://github.com/josephbabbitt/Scout3/wiki/#--functions)
 7. [Creating your own Scout3 tags](https://github.com/josephbabbitt/Scout3/wiki/#--creating-your-own-scout3-tags)
 - SetUp 
 - 
@@ -40,11 +40,11 @@
 - 
 - A scout3-timer is a highly customizable element for timing things.
     - You can create multiple types of timers
-    - THe scout3-timer will always return a number with two decimals even if you specify a `places` attr. The places attr is used for the user display only.
+    - The scout3-timer will always return a number with two decimals even if you specify a `places` attr. The places attr is used for the user display only.
         - Types: 
             - One Button- A timer that will start when a button is pressed and stop when the button is pressed: `type="single"`
             - Two Button- A timer that will start when a start button is pressed and stop when a stop button is pressed: `type="double"`
-    - A places atribute is also added to the element to specify the frequency of the timer
+    - A places attribute is also added to the element to specify the frequency of the timer
         - Options:
             - "1": X
             - "2": X.X
@@ -54,10 +54,10 @@
     - A label for the input can be made by passing the `label="xxx"`
     - The values can be read as soon as the user stops or pauses the timer using the Scout3 variable
     - Timers can also be triggered by tapping the number that it being displayed. Tap once to start. Tap again to stop
-- Clases:
+- Classes:
 - 
     - If you add a class to the Scout3 version of the tag the generated tag will also have those effects due to inheritance
-    - If you only want to target a spefic part of the `Scout3` tag children then use [css selectors](http://www.w3schools.com/cssref/css_selectors.asp)
+    - If you only want to target a specific part of the `Scout3` tag children then use [css selectors](http://www.w3schools.com/cssref/css_selectors.asp)
     - Additionally for radio buttons and selectors every option has a class of **child+childnumber** (starting at 0)
 - Screens `<scout3-screen>`
 -
